@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Salidas locales / datos de ejecución
+*.log
+.wineprefix/
+wineprefix/
+downloads/
+local-data/
+
+# Preferencias del editor / SO
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# No commitar binarios de Roblox ni prefijos Wine
+*.exe
+*.dll
+!packaging/**
+drive_c/
+
+# Secrets — nunca subir
+.env
+*.cookie
+*cookie*
+.netrc

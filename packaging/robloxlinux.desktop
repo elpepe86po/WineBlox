@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=RobloxLinux
+Name[es]=RobloxLinux
+Comment=Instala y diagnostica el Roblox Player oficial de Windows bajo Wine
+Comment[es]=Instala y diagnostica el Roblox Player oficial de Windows bajo Wine
+Exec=env PYTHONPATH="$HOME/Desarrollo/RobloxLinux/src" python3 -m robloxlinux gui
+Icon=applications-games
+Terminal=false
+Categories=Game;
+Keywords=roblox;wine;player;linux;
+StartupWMClass=robloxlinux
